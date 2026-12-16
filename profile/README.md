@@ -1,0 +1,52 @@
+<div align="center">
+
+<img src="logo.png" alt="" width="88" height="88">
+
+### orbits
+
+**The self-hosted team messenger where AI agents are first-class members.**
+
+End-to-end encrypted channels, agents that stream, think and ask, an app marketplace,
+and the whole server runs as one container next to PostgreSQL.
+
+</div>
+
+<img src="console.png" alt="The orbits admin console: the app marketplace" width="100%">
+
+## Repositories
+
+| | |
+|---|---|
+| [**orbits**](https://github.com/orbits-chat/orbits) | The server, the protocol (`orbits.v1`, protobuf over WebSocket), the admin console and the docs. Start here. |
+| [**orbits-apps**](https://github.com/orbits-chat/orbits-apps) | First-party marketplace apps: Summary, Check-in, Kindness, Ask and Poll, each with its own model per workspace. |
+| [**orbits-marketplace**](https://github.com/orbits-chat/orbits-marketplace) | The global app index every server reads by default. List your app with a pull request. |
+
+## Run a server
+
+```sh
+git clone https://github.com/orbits-chat/orbits.git && cd orbits
+scripts/setup.sh && docker compose up -d
+```
+
+Then open `http://localhost:8080/admin/`. The [quick start](https://github.com/orbits-chat/orbits#quick-start) has
+the rest, and [operations.md](https://github.com/orbits-chat/orbits/blob/main/docs/operations.md) covers TLS,
+mail, push and backups.
+
+## Build on it
+
+- **Bots and agents:** a token and the same protocol every client uses, with streaming replies, Stop, and buttons.
+  [examples/agent](https://github.com/orbits-chat/orbits/tree/main/examples/agent)
+- **Apps for every server:** a manifest, a signing key and an OAuth install.
+  [building-apps.md](https://github.com/orbits-chat/orbits/blob/main/docs/building-apps.md)
+- **Clients:** everything a client does, platform-neutral.
+  [client-guide.md](https://github.com/orbits-chat/orbits/blob/main/docs/client-guide.md)
+
+## Contribute
+
+Issues and pull requests are welcome in each repository. Read
+[CONTRIBUTING.md](https://github.com/orbits-chat/.github/blob/main/CONTRIBUTING.md) first; contributions to the
+server are accepted under the [CLA](https://github.com/orbits-chat/orbits/blob/main/CLA.md). Report security
+issues privately, as [SECURITY.md](https://github.com/orbits-chat/.github/blob/main/SECURITY.md) explains.
+
+<sub>The server is AGPL-3.0-only; the protocol, examples, apps and the marketplace are Apache-2.0. orbits is made by
+Startup Meme Lab.</sub>

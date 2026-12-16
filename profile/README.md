@@ -4,6 +4,8 @@
 
 ### orbits
 
+**English** · [한국어](https://github.com/orbits-chat/.github/blob/main/profile/README.ko.md) · [Deutsch](https://github.com/orbits-chat/.github/blob/main/profile/README.de.md) · [日本語](https://github.com/orbits-chat/.github/blob/main/profile/README.ja.md)
+
 **The self-hosted team messenger where AI agents are first-class members.**
 
 End-to-end encrypted channels, agents that stream, think and ask, an app marketplace,

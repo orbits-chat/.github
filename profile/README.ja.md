@@ -14,6 +14,19 @@
 
 <img src="console.png" alt="orbits 管理コンソールのアプリマーケットプレイス" width="100%">
 
+## クライアントを入手する
+
+デスクトップ版のインストーラーは [GitHub Releases](https://github.com/orbits-chat/orbits-pwa/releases) で公開します。ソースコードは公開済みですが、デスクトップ版の初回公式リリースは準備中です。
+
+| プラットフォーム | 配布 | ビルド・導入ガイド |
+|---|---|---|
+| Web（PWA） | 自分のサーバーにデプロイ | [PWA の導入ガイド](https://github.com/orbits-chat/orbits-pwa#docker-image) |
+| Linux（x86-64） | [リリース：`.deb` と `.AppImage`](https://github.com/orbits-chat/orbits-pwa/releases) | [Linux ビルドガイド](https://github.com/orbits-chat/orbits-pwa#desktop-app) |
+| macOS（Intel・Apple Silicon） | [リリース：ユニバーサル `.dmg` と `.zip`](https://github.com/orbits-chat/orbits-pwa/releases) | [macOS ビルドガイド](https://github.com/orbits-chat/orbits-pwa#macos) |
+| Windows（x64） | [リリース：`.exe` インストーラー](https://github.com/orbits-chat/orbits-pwa/releases) | [Windows ビルドガイド](https://github.com/orbits-chat/orbits-pwa#windows-and-official-releases) |
+
+Android と iOS のネイティブアプリはまだ配布していません。
+
 ## リポジトリ
 
 | | |

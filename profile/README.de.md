@@ -14,6 +14,20 @@ Ende-zu-Ende-verschlüsselte Kanäle, Agenten, die Antworten streamen, ihren Den
 
 <img src="console.png" alt="Der App-Marktplatz in der orbits-Admin-Konsole" width="100%">
 
+## Client beziehen
+
+Die Desktop-Installationsdateien erscheinen unter [GitHub Releases](https://github.com/orbits-chat/orbits-pwa/releases).
+Der Quellcode ist öffentlich; die erste offizielle Desktop-Version steht noch aus.
+
+| Plattform | Bereitstellung | Anleitung |
+|---|---|---|
+| Web (PWA) | Auf dem eigenen Server betreiben | [PWA bereitstellen](https://github.com/orbits-chat/orbits-pwa#docker-image) |
+| Linux (x86-64) | [Releases: `.deb` und `.AppImage`](https://github.com/orbits-chat/orbits-pwa/releases) | [Linux-Build](https://github.com/orbits-chat/orbits-pwa#desktop-app) |
+| macOS (Intel und Apple Silicon) | [Releases: universelle `.dmg` und `.zip`](https://github.com/orbits-chat/orbits-pwa/releases) | [macOS-Build](https://github.com/orbits-chat/orbits-pwa#macos) |
+| Windows (x64) | [Releases: `.exe`-Installer](https://github.com/orbits-chat/orbits-pwa/releases) | [Windows-Build](https://github.com/orbits-chat/orbits-pwa#windows-and-official-releases) |
+
+Für Android und iOS gibt es noch keine nativen Apps zum Herunterladen.
+
 ## Repositories
 
 | | |

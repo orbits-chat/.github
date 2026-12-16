@@ -14,6 +14,19 @@
 
 <img src="console.png" alt="orbits 관리자 콘솔의 앱 마켓플레이스" width="100%">
 
+## 클라이언트 자료실
+
+데스크톱 설치 파일은 [GitHub Releases](https://github.com/orbits-chat/orbits-pwa/releases)에 올라옵니다. 소스는 공개되어 있으며, 첫 공식 데스크톱 릴리스는 아직 준비 중입니다.
+
+| 플랫폼 | 배포 | 빌드·설치 안내 |
+|---|---|---|
+| 웹 (PWA) | 자체 서버에 배포 | [PWA 배포 가이드](https://github.com/orbits-chat/orbits-pwa#docker-image) |
+| Linux (x86-64) | [릴리스: `.deb`, `.AppImage`](https://github.com/orbits-chat/orbits-pwa/releases) | [Linux 빌드 가이드](https://github.com/orbits-chat/orbits-pwa#desktop-app) |
+| macOS (Intel 및 Apple Silicon) | [릴리스: 유니버설 `.dmg`, `.zip`](https://github.com/orbits-chat/orbits-pwa/releases) | [macOS 빌드 가이드](https://github.com/orbits-chat/orbits-pwa#macos) |
+| Windows (x64) | [릴리스: `.exe` 설치 파일](https://github.com/orbits-chat/orbits-pwa/releases) | [Windows 빌드 가이드](https://github.com/orbits-chat/orbits-pwa#windows-and-official-releases) |
+
+Android와 iOS 네이티브 앱은 아직 배포되지 않았습니다.
+
 ## 저장소
 
 | | |

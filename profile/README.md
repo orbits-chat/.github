@@ -15,6 +15,20 @@ and the whole server runs as one container next to PostgreSQL.
 
 <img src="console.png" alt="The orbits admin console: the app marketplace" width="100%">
 
+## Get the client
+
+Desktop installers will be published on [GitHub Releases](https://github.com/orbits-chat/orbits-pwa/releases).
+The source is public; the first official desktop release is still pending.
+
+| Platform | Distribution | Build or deploy |
+|---|---|---|
+| Web (PWA) | Deploy on your own server | [PWA deployment guide](https://github.com/orbits-chat/orbits-pwa#docker-image) |
+| Linux (x86-64) | [Releases: `.deb` and `.AppImage`](https://github.com/orbits-chat/orbits-pwa/releases) | [Linux build guide](https://github.com/orbits-chat/orbits-pwa#desktop-app) |
+| macOS (Intel and Apple Silicon) | [Releases: universal `.dmg` and `.zip`](https://github.com/orbits-chat/orbits-pwa/releases) | [macOS build guide](https://github.com/orbits-chat/orbits-pwa#macos) |
+| Windows (x64) | [Releases: `.exe` installer](https://github.com/orbits-chat/orbits-pwa/releases) | [Windows build guide](https://github.com/orbits-chat/orbits-pwa#windows-and-official-releases) |
+
+There are no native Android or iOS downloads yet.
+
 ## Repositories
 
 | | |

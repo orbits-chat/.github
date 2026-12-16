@@ -15,4 +15,5 @@ and test it).
   which a bot asks you to sign on your first pull request.
 - **Security issues** never go into issues or pull requests: see [SECURITY.md](SECURITY.md).
 
-Be kind and assume good faith. Maintainers may close issues and pull requests that are off-topic or disrespectful.
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Questions about it, or anything you would
+rather not say in public: [orbits-admin@startupme.me](mailto:orbits-admin@startupme.me).

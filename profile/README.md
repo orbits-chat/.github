@@ -46,7 +46,9 @@ mail, push and backups.
 Issues and pull requests are welcome in each repository. Read
 [CONTRIBUTING.md](https://github.com/orbits-chat/.github/blob/main/CONTRIBUTING.md) first; contributions to the
 server are accepted under the [CLA](https://github.com/orbits-chat/orbits/blob/main/CLA.md). Report security
-issues privately, as [SECURITY.md](https://github.com/orbits-chat/.github/blob/main/SECURITY.md) explains.
+issues privately, as [SECURITY.md](https://github.com/orbits-chat/.github/blob/main/SECURITY.md) explains. Everyone
+follows the [Code of Conduct](https://github.com/orbits-chat/.github/blob/main/CODE_OF_CONDUCT.md); the maintainers
+are at [orbits-admin@startupme.me](mailto:orbits-admin@startupme.me).
 
 <sub>The server is AGPL-3.0-only; the protocol, examples, apps and the marketplace are Apache-2.0. orbits is made by
 Startup Meme Lab.</sub>
